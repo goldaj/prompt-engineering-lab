@@ -1,0 +1,2 @@
+# Contributions
+Use a separate branch and unique run ID. Record model as actually displayed, interface, date UTC, accessible settings or unknown, session isolation, exact prompt ID and raw output. JSONL fields: run_id, model, case_id, output, synthetic (boolean). Do not include private data. Keep synthetic fixtures separate. Submit raw records and report with limitations; do not overwrite other models' runs. Independent reviewer checks completeness and scoring. Do not treat model agreement as proof.

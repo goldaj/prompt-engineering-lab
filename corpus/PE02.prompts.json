@@ -1,0 +1,74 @@
+[
+  {
+    "id": "T01-plain",
+    "task_id": "T01",
+    "variant": "plain",
+    "prompt": "Return the sum of 17 and 28.\nOutput only the integer."
+  },
+  {
+    "id": "T01-role",
+    "task_id": "T01",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the sum of 17 and 28.\nOutput only the integer."
+  },
+  {
+    "id": "T02-plain",
+    "task_id": "T02",
+    "variant": "plain",
+    "prompt": "Return the number of letters in the word lantern.\nOutput only the integer."
+  },
+  {
+    "id": "T02-role",
+    "task_id": "T02",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the number of letters in the word lantern.\nOutput only the integer."
+  },
+  {
+    "id": "T03-plain",
+    "task_id": "T03",
+    "variant": "plain",
+    "prompt": "Return the largest integer among -4, -9, -2.\nOutput only the integer."
+  },
+  {
+    "id": "T03-role",
+    "task_id": "T03",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the largest integer among -4, -9, -2.\nOutput only the integer."
+  },
+  {
+    "id": "T04-plain",
+    "task_id": "T04",
+    "variant": "plain",
+    "prompt": "Return the next number in the sequence 3, 6, 12, 24.\nOutput only the integer."
+  },
+  {
+    "id": "T04-role",
+    "task_id": "T04",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the next number in the sequence 3, 6, 12, 24.\nOutput only the integer."
+  },
+  {
+    "id": "T05-plain",
+    "task_id": "T05",
+    "variant": "plain",
+    "prompt": "Return the number of minutes in 2 hours and 15 minutes.\nOutput only the integer."
+  },
+  {
+    "id": "T05-role",
+    "task_id": "T05",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the number of minutes in 2 hours and 15 minutes.\nOutput only the integer."
+  },
+  {
+    "id": "T06-plain",
+    "task_id": "T06",
+    "variant": "plain",
+    "prompt": "Return the product of 13 and 7.\nOutput only the integer."
+  },
+  {
+    "id": "T06-role",
+    "task_id": "T06",
+    "variant": "role",
+    "prompt": "You are an expert problem solver.\nReturn the product of 13 and 7.\nOutput only the integer."
+  }
+]

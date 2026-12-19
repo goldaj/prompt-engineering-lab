@@ -1,0 +1,2 @@
+# Roadmap
+PE01 language; PE02 expert role; PE03 Markdown; PE04 length; PE05 examples; PE06 self-review; PE07 decomposition; PE08 imperative phrasing; PE09 skills; PE10 instruction order; PE11 requested reasoning language (observable outputs only, no hidden reasoning); PE12 transfer across models. First pilot PE02. No other model invoked. Model-specific results must be recorded by actual contributors.
