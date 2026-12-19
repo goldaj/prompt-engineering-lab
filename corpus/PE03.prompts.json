@@ -1,0 +1,434 @@
+[
+  {
+    "id": "M1-plain",
+    "task_id": "M1",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (17 * 9 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M1-markdown",
+    "task_id": "M1",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (17 * 9 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M1-compact",
+    "task_id": "M1",
+    "variant": "compact",
+    "prompt": "Task: Compute (17 * 9 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M2-plain",
+    "task_id": "M2",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (24 * 12 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M2-markdown",
+    "task_id": "M2",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (24 * 12 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M2-compact",
+    "task_id": "M2",
+    "variant": "compact",
+    "prompt": "Task: Compute (24 * 12 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M3-plain",
+    "task_id": "M3",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (31 * 15 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M3-markdown",
+    "task_id": "M3",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (31 * 15 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M3-compact",
+    "task_id": "M3",
+    "variant": "compact",
+    "prompt": "Task: Compute (31 * 15 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M4-plain",
+    "task_id": "M4",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (38 * 18 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M4-markdown",
+    "task_id": "M4",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (38 * 18 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M4-compact",
+    "task_id": "M4",
+    "variant": "compact",
+    "prompt": "Task: Compute (38 * 18 + 8) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M5-plain",
+    "task_id": "M5",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (45 * 21 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M5-markdown",
+    "task_id": "M5",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (45 * 21 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M5-compact",
+    "task_id": "M5",
+    "variant": "compact",
+    "prompt": "Task: Compute (45 * 21 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M6-plain",
+    "task_id": "M6",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (52 * 24 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M6-markdown",
+    "task_id": "M6",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (52 * 24 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M6-compact",
+    "task_id": "M6",
+    "variant": "compact",
+    "prompt": "Task: Compute (52 * 24 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M7-plain",
+    "task_id": "M7",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (59 * 27 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M7-markdown",
+    "task_id": "M7",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (59 * 27 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M7-compact",
+    "task_id": "M7",
+    "variant": "compact",
+    "prompt": "Task: Compute (59 * 27 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M8-plain",
+    "task_id": "M8",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (66 * 30 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M8-markdown",
+    "task_id": "M8",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (66 * 30 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M8-compact",
+    "task_id": "M8",
+    "variant": "compact",
+    "prompt": "Task: Compute (66 * 30 + 8) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M9-plain",
+    "task_id": "M9",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (73 * 33 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M9-markdown",
+    "task_id": "M9",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (73 * 33 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M9-compact",
+    "task_id": "M9",
+    "variant": "compact",
+    "prompt": "Task: Compute (73 * 33 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M10-plain",
+    "task_id": "M10",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (80 * 36 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M10-markdown",
+    "task_id": "M10",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (80 * 36 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M10-compact",
+    "task_id": "M10",
+    "variant": "compact",
+    "prompt": "Task: Compute (80 * 36 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M11-plain",
+    "task_id": "M11",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (87 * 39 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M11-markdown",
+    "task_id": "M11",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (87 * 39 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M11-compact",
+    "task_id": "M11",
+    "variant": "compact",
+    "prompt": "Task: Compute (87 * 39 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M12-plain",
+    "task_id": "M12",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (94 * 42 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M12-markdown",
+    "task_id": "M12",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (94 * 42 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M12-compact",
+    "task_id": "M12",
+    "variant": "compact",
+    "prompt": "Task: Compute (94 * 42 + 8) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M13-plain",
+    "task_id": "M13",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (101 * 45 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M13-markdown",
+    "task_id": "M13",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (101 * 45 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M13-compact",
+    "task_id": "M13",
+    "variant": "compact",
+    "prompt": "Task: Compute (101 * 45 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M14-plain",
+    "task_id": "M14",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (108 * 48 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M14-markdown",
+    "task_id": "M14",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (108 * 48 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M14-compact",
+    "task_id": "M14",
+    "variant": "compact",
+    "prompt": "Task: Compute (108 * 48 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M15-plain",
+    "task_id": "M15",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (115 * 51 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M15-markdown",
+    "task_id": "M15",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (115 * 51 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M15-compact",
+    "task_id": "M15",
+    "variant": "compact",
+    "prompt": "Task: Compute (115 * 51 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M16-plain",
+    "task_id": "M16",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (122 * 54 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M16-markdown",
+    "task_id": "M16",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (122 * 54 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M16-compact",
+    "task_id": "M16",
+    "variant": "compact",
+    "prompt": "Task: Compute (122 * 54 + 8) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M17-plain",
+    "task_id": "M17",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (129 * 57 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M17-markdown",
+    "task_id": "M17",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (129 * 57 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M17-compact",
+    "task_id": "M17",
+    "variant": "compact",
+    "prompt": "Task: Compute (129 * 57 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M18-plain",
+    "task_id": "M18",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (136 * 60 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M18-markdown",
+    "task_id": "M18",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (136 * 60 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M18-compact",
+    "task_id": "M18",
+    "variant": "compact",
+    "prompt": "Task: Compute (136 * 60 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M19-plain",
+    "task_id": "M19",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (143 * 63 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M19-markdown",
+    "task_id": "M19",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (143 * 63 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M19-compact",
+    "task_id": "M19",
+    "variant": "compact",
+    "prompt": "Task: Compute (143 * 63 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M20-plain",
+    "task_id": "M20",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (150 * 66 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M20-markdown",
+    "task_id": "M20",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (150 * 66 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M20-compact",
+    "task_id": "M20",
+    "variant": "compact",
+    "prompt": "Task: Compute (150 * 66 + 8) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M21-plain",
+    "task_id": "M21",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (157 * 69 + 5) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M21-markdown",
+    "task_id": "M21",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (157 * 69 + 5) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M21-compact",
+    "task_id": "M21",
+    "variant": "compact",
+    "prompt": "Task: Compute (157 * 69 + 5) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M22-plain",
+    "task_id": "M22",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (164 * 72 + 6) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M22-markdown",
+    "task_id": "M22",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (164 * 72 + 6) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M22-compact",
+    "task_id": "M22",
+    "variant": "compact",
+    "prompt": "Task: Compute (164 * 72 + 6) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M23-plain",
+    "task_id": "M23",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (171 * 75 + 7) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M23-markdown",
+    "task_id": "M23",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (171 * 75 + 7) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M23-compact",
+    "task_id": "M23",
+    "variant": "compact",
+    "prompt": "Task: Compute (171 * 75 + 7) modulo 37.\nOutput: Return only the integer."
+  },
+  {
+    "id": "M24-plain",
+    "task_id": "M24",
+    "variant": "plain",
+    "prompt": "Task:\nCompute (178 * 78 + 8) modulo 37.\nOutput:\nReturn only the integer."
+  },
+  {
+    "id": "M24-markdown",
+    "task_id": "M24",
+    "variant": "markdown",
+    "prompt": "**Task:**\nCompute (178 * 78 + 8) modulo 37.\n**Output:**\nReturn only the integer."
+  },
+  {
+    "id": "M24-compact",
+    "task_id": "M24",
+    "variant": "compact",
+    "prompt": "Task: Compute (178 * 78 + 8) modulo 37.\nOutput: Return only the integer."
+  }
+]
